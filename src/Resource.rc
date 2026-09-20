@@ -1,0 +1,13 @@
+﻿#include <windows.h>
+
+#define IDI_MAIN_ICON       100
+#define IDR_PAYLOAD         101
+#define IDR_BACKGROUND      102
+#define IDR_FONT_REGULAR    103
+#define IDR_FONT_BOLD       104
+
+IDI_MAIN_ICON       ICON    "icon.ico"
+IDR_PAYLOAD         RCDATA  "mchooks.dll"
+IDR_BACKGROUND      RCDATA  "background.png"
+IDR_FONT_REGULAR    RCDATA  "Inter-Regular.ttf"
+IDR_FONT_BOLD       RCDATA  "Inter-Bold.ttf"
